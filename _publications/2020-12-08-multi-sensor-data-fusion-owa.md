@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/2020-12-08-multi-sensor-data-fusion-owa
 excerpt: 'A method for combining conflicting evidence in Dempster–Shafer theory using soft likelihood functions and OWA operators, applied to multi-sensor target recognition. (Second author)'
-date: 2020-12-08
+date: 2021-04-01
 venue: 'ISA Transactions'
 paperurl: 'https://doi.org/10.1016/j.isatra.2020.12.009'
 citation: 'Xiangjun Mi, Tongxuan Lv, Ye Tian, Bingyi Kang. (2021). &quot;Multi-sensor data fusion based on soft likelihood functions and OWA aggregation and its application in target recognition system.&quot; <i>ISA Transactions</i>, 112, 137–149.'

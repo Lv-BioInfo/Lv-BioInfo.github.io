@@ -23,7 +23,7 @@ Selected work
 - **Cross-species prediction of plant histone modifications** — *Genome Biology* (2026), first author.
 - **Multi-tissue chromatin accessibility modeling in rice (PhytoRegNet)** and **pan-plant sequence-to-chromatin modeling (PhytoRegLM)** — manuscripts in preparation.
 - **Single-cell chromatin accessibility modeling across plant species** — ongoing.
-- **AI for plant *cis*-regulatory element design** — invited review, under review at *The Plant Cell*.
+- **AI for plant *cis*-regulatory element design** — review article, under review at *The Plant Cell*.
 
 Education
 ======
@@ -33,4 +33,4 @@ Education
 
 Other
 ======
-I co-authored the textbook *AI Decoding the Genome* (Higher Education Press, in production), and I help maintain the GPU and HPC infrastructure of the Computational Biology Group at Nanjing University.
+I co-authored the textbook *AI Decoding the Genome* (Higher Education Press, in production; [companion website](https://biobigdata.nju.edu.cn/bpgenome)), and I help maintain the GPU and HPC infrastructure of the Computational Biology Group at Nanjing University.
