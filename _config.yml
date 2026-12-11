@@ -12,7 +12,7 @@ site_theme               : "default" # 可选: "default", "air", "sunrise", "min
 title                    : "Tongxuan Lv"
 title_separator          : "-"
 name                     : &name "Tongxuan Lv"
-description              : &description "Tongxuan Lv's academic homepage — deep learning for regulatory genomics and computational genomics."
+description              : &description "Tongxuan Lv's academic homepage — Ph.D. candidate at Nanjing University working on deep learning for plant regulatory genomics."
 url                      : https://lv-bioinfo.github.io # 你的站点地址（GitHub 会自动转小写）
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Lv-BioInfo/Lv-BioInfo.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "WechatIMG1989.jpeg"               # 把头像放到 images/profile.png
   name             : "Tongxuan Lv"               # 想显示中文名可改成 "吕同轩 (Tongxuan Lv)"
   pronouns         : # example: "she/her"  
-  bio              : "Bioinformatics researcher · deep learning for regulatory genomics"  # 按你的身份微调，如 PhD candidate / Postdoc
+  bio              : "Ph.D. candidate · AI for plant regulatory genomics"
   location         : "Nanjing, China"                           # 待填写，例如 "Beijing, China"
   employer         : "Dr. Dijun Chen Lab, Nanjing University"                           # 待填写：课题组 / 院校，例如 "Dr. Chen Lab, XX University"
   uri              : # URL
@@ -87,6 +87,8 @@ publication_category:
     title: 'Books'
   manuscripts:
     title: 'Journal Articles'    
+  underreview:
+    title: 'Under Review'
   conferences:
     title: 'Conference Papers'
 
